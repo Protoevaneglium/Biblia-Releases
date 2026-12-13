@@ -2,7 +2,9 @@
 
 Patch notes for the update from build 57 · 12 December 2026
 
-**Build 58 preview.** The changes below apply to the build 58 release candidate. The build 57 APK does not include these fixes.
+**[Build 58 is the official Beta](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build58).** Update over Build 57 without uninstalling. Build 57 remains available in the release archive.
+
+The final Android 14 emulator check installed the official APK over Build 57. The test note, highlight and chapter were preserved, and offline narration played in airplane mode.
 
 ## Scripture Search
 
