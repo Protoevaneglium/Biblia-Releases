@@ -1,11 +1,73 @@
-# Biblia Beta downloads
+# Biblia - Bible Study App
 
-Biblia is a free, offline-first Bible study app for Android. This repository contains official downloads and distribution information, not the app’s source code.
+**Let Scripture interpret Scripture. Read, listen, and compare Bible passages.**
 
-**[Download the official Beta](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build59)**. In the GitHub app, open **Assets** and tap the APK named at the top of the release page. Install over an existing Beta without uninstalling or clearing app data.
+Biblia is a free, offline-first Android Bible study app. This public repository contains official downloads and distribution information, not the proprietary app source code.
 
-**Build 69:** The APK is about 30 MB, with built-in offline BSB text. Bob Souer’s BSB narration is a separate, optional 967 MB download inside Biblia. New installs can dismiss the catalog and start reading without downloading anything.
+## Download Biblia
 
-**Earlier Build 63 patch:** An expanded outbound search filter keeps common explicit terms, site names, and many disguised spellings on the device. Local Scripture search is unchanged. [Build 63 patch notes](release-notes/Biblia-0.9.0-beta-build63-patch-notes.md). [Build 58 release and patch notes](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build58) remain available.
+| Distribution channel | Current status |
+| --- | --- |
+| GitHub direct download | **[0.9.0 Beta · Build 90](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build59)** |
+| Google Play closed test | Build 92 is the previous live release; Build 102 was submitted on December 23, 2026 and is awaiting review. |
+| Open Beta | Planned; not yet open to the public. |
+
+The current GitHub APK is `Biblia-0.9.0-beta-build90.apk` (about 30 MB), with bundled offline BSB Scripture. Bob Souer’s narration is a separate optional 967 MB download. The original release tag contains `build59`, but the APK filename identifies Build 90.
+
+Open the release's **Assets** section to download the APK and verify its checksum. Update in place without uninstalling or clearing app data. Use Google Play for updates if you installed through Google Play. If Android rejects an update, keep your existing installation.
+
+Build 102's new features are described below using the upcoming Google Play listing. They are not all present in Build 90. The Build 102 GitHub download is pending final upgrade verification.
+
+---
+
+The Holy Spirit, The Bible, and You
+
+Biblia is built around a simple principle: let Scripture interpret Scripture. Rather than filling your reading experience with devotional feeds, social timelines, or AI-generated answers, Biblia gives you powerful study tools that keep God’s Word at the center. It is free, ad-free, and requires no account.
+
+## Follow Scripture where it leads
+
+- Tap a verse number to explore parallel and related passages, then follow another verse to discover its connections. Start from the reader, Scripture Search, or the Study comparison panes.
+- Search your downloaded Bible offline and explore all matching passages in manageable pages.
+- Compare two translations in stacked reading panes, with independent passage and translation selection.
+- Hold a verse to copy, highlight, take notes, or explore parallels. Your notes, highlights and reading position remain on your device.
+- Learn the Scripture-interprets-Scripture method with a practical How to Study guide.
+
+## Go deeper into the original languages
+
+- Explore the full range of assigned Strong’s Hebrew, Aramaic and Greek dictionary numbers offline, with lemmas, transliteration and detailed STEP word senses.
+- Tap linked words in supported editions, including BSB, KJV and ASV, and follow Scripture occurrences into related passages. Select John passages in the WEB edition also have reviewed word links. Lexical coverage varies by edition.
+- See the difference between Scripture itself and supplementary research. Optional Web Search provides up to 100 relevant results, including Protestant commentaries, GotQuestions articles, and historical background from Wikipedia. Sources are identified with links so you can examine them for yourself.
+
+## Read and listen offline
+
+- Open the Berean Standard Bible offline on first launch. Discover additional editions by language and Scripture coverage, with BSB, WEB and KJV featured. Licensed online-only editions are clearly marked and open in your browser.
+- Download the optional complete BSB narration by Bob Souer. Follow along with verse highlighting, automatic chapter advance, playback-speed control, seeking, and background listening.
+- Download supported text and audio independently, with background download progress and completion notifications when enabled.
+
+## See the biblical world
+
+Explore historical biblical locations through maps, illustrations and modern satellite imagery. Open available locations in Google Maps using your browser to connect the historical setting to present-day geography.
+
+## Make Biblia your own
+
+- Choose from 31 visual themes, including seasonal palettes and restful light and dark options.
+- Set Scripture text from 100% to 200% in 10% steps for comfortable reading.
+- Choose from 70 interface language options for core menus and controls. Some longer help text may remain in English.
+
+## Your study, your privacy
+
+Biblia does not include ads, app-owned analytics, automatic crash reporting, or cloud accounts. Reading history, notes, highlights, and preferences stay on your device. The bundled Bible, downloaded editions and local word-study tools work offline; internet access is needed for downloads, optional online research, and external links. Translation and audio availability vary by edition.
+
+Less distraction. More Scripture. Study the Word at your own pace.
+
+---
+
+## Release history and licensing
+
+- [Current Build 90 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build59)
+- [Earlier Build 63 patch notes](release-notes/Biblia-0.9.0-beta-build63-patch-notes.md)
+- [Build 58 release and patch notes](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build58)
 
 The app’s proprietary portions are © 2026 Travis Stange and licensed for free use under the [Biblia Proprietary Freeware License](LICENSE). Scripture, narration and other third-party materials retain their separate terms. Share the link to the official release rather than mirroring the APK.
+
+[Privacy policy](https://biblia-privacy-policy.stangeai.chatgpt.site/)
