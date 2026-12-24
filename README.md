@@ -4,19 +4,21 @@
 
 Biblia is a free, offline-first Android Bible study app. This public repository contains official downloads and distribution information, not the proprietary app source code.
 
-## Download Biblia
+## [Download Biblia 0.9.0 Beta · Build 102](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build102)
+
+**[Direct APK download · Biblia-0.9.0-beta-build102.apk (42.8 MB)](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build102/Biblia-0.9.0-beta-build102.apk)** · [SHA-256 checksum](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build102/Biblia-0.9.0-beta-build102.apk.sha256)
 
 | Distribution channel | Current status |
 | --- | --- |
-| GitHub direct download | **[0.9.0 Beta · Build 90](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build59)** |
+| GitHub direct download | **[0.9.0 Beta · Build 102](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build102)** |
 | Google Play closed test | **Build 102 is live for existing closed testers** (December 23, 2026). Not a public Play release. |
 | Open Beta | Planned; not yet open to the public. |
 
-The current GitHub APK is `Biblia-0.9.0-beta-build90.apk` (about 30 MB), with bundled offline BSB Scripture. Bob Souer’s narration is a separate optional 967 MB download. The original release tag contains `build59`, but the APK filename identifies Build 90.
+The current GitHub APK is `Biblia-0.9.0-beta-build102.apk` (42,846,202 bytes), with bundled offline BSB Scripture. Bob Souer’s narration is a separate optional 967 MB download. The published APK was downloaded and its SHA-256 verified.
 
-Open the release's **Assets** section to download the APK and verify its checksum. Update in place without uninstalling or clearing app data. Use Google Play for updates if you installed through Google Play. If Android rejects an update, keep your existing installation.
+Use the direct APK link above or the release’s **Assets** section. Update in place without uninstalling or clearing app data. The app identity and signing certificate match earlier builds, but a populated in-place upgrade has not yet been verified on a device. Use Google Play for updates if you installed through Google Play. If Android rejects an update, keep your existing installation.
 
-Build 102's new features are described below using the upcoming Google Play listing. They are not all present in Build 90. The Build 102 GitHub download is pending final upgrade verification.
+Build 102’s features are described below. The public Google Play Open Beta remains planned; the current Play release is for enrolled closed testers only.
 
 ---
 
@@ -64,7 +66,8 @@ Less distraction. More Scripture. Study the Word at your own pace.
 
 ## Release history and licensing
 
-- [Current Build 90 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build59)
+- [Current Build 102 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build102)
+- [Archived Build 90 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build59)
 - [Earlier Build 63 patch notes](release-notes/Biblia-0.9.0-beta-build63-patch-notes.md)
 - [Build 58 release and patch notes](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build58)
 
