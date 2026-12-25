@@ -1,0 +1,24 @@
+# Biblia 0.9.0 Beta — Build 103
+**Christmas patch · December 25, 2026**
+
+Status: approved private test; official distribution pending. Build 102 remains the available GitHub and Google Play closed-testing release until the new package is ready for distribution.
+
+## Study without losing your place
+- Switching between Bible, Study, Scripture Search, and Web Search retains the current reading position, both comparison panes, and search queries/results during the session.
+- Each chapter button now gives its own touch feedback instead of highlighting the entire chapter grid.
+
+## Better Scripture search and word study
+- Scripture Search handles exact phrases, related wording, and curated Scripture connections, with the distinctions clearly labeled. It retrieves genuine matches in pages without an arbitrary cap. No AI or generated verses.
+- Expanded offline World English Bible (WEB) Strong’s coverage across all 66 books using screened word-to-number links. Unverified words remain clearly identified rather than receiving guessed Strong’s numbers. BSB, KJV and ASV word study remains available.
+- Fixed the offline dictionary cache issue that prevented verified WEB links from opening correctly.
+- Translation selectors in Study and the catalog reached through Settings or the reader’s audio controls now initiate catalog loading when needed. Manual refresh remains available.
+
+## A more polished Biblia
+- Rounded the scrollable Strong’s and comparison translation panels; improved footer spacing and prevented the wordmark from being clipped.
+- The Biblia wordmark is standalone, while its return-to-Bible action remains available.
+- Added 25 optional gradient themes: 12 vibrant neon combinations, 12 calming combinations, and Christmas Glow. All 56 themes have gradient preview swatches in Settings. Existing colors, including Sunrise and Neon, are unchanged.
+
+## Updates and compatibility
+Biblia remains free, ad-free and offline-first. Bible text, audio availability, personal notes, highlights, settings and downloads are not intentionally changed by this patch. Install the official update in place after it becomes available; do not uninstall Biblia or clear its storage. Google Play installations should update through Google Play.
+
+The candidate retains the existing official application identity and registered upload signing certificate; its version code is 103, to follow 102. Physical-device populated upgrade verification remains outstanding. The GitHub download will be updated only after the Google Play-signed APK is available and verified.
