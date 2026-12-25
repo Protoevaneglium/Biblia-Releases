@@ -1,7 +1,7 @@
 # Biblia 0.9.0 Beta — Build 103
 **Christmas patch · December 25, 2026**
 
-Status: [Official GitHub Beta available now](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build103). Build 103 was submitted to Google Play Closed testing - Alpha on December 25; review is pending. Build 102 remains the active Play release until approval.
+Status: **Known regression; Build 103 withdrawn from review.** [Archived GitHub Beta](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build103). The shared list renderer could crash theme, Bible, audio, and Study selectors and prevent Historical Maps from opening. A Build 104 hotfix has been prepared. If already using Build 103, update in place when available; do not downgrade or clear storage.
 
 ## Study without losing your place
 - Switching between Bible, Study, Scripture Search, and Web Search retains the current reading position, both comparison panes, and search queries/results during the session.
