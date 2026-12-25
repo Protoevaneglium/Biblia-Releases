@@ -14,7 +14,7 @@ Biblia is a free, offline-first Android Bible study app. This public repository 
 | Google Play closed test | **Build 102 is live for existing closed testers** (December 23, 2026). Not a public Play release. |
 | Open Beta | Planned; not yet open to the public. |
 
-> **Upcoming Christmas patch · Build 103:** The December 25 cumulative test is approved. It adds 25 themes (56 total), previews for every theme, persistent study/search state, better phrase search, expanded WEB Strong’s links, and catalog and popup fixes. [Read the Build 103 patch notes](release-notes/Biblia-0.9.0-beta-build103-patch-notes.md). The official Build 102 download above remains current until the new Google Play-signed APK is verified.
+> **Upcoming Christmas patch · Build 103:** The December 25 cumulative test is approved. It adds 25 themes (56 total), previews for every theme, persistent study/search state, better phrase search, expanded WEB Strong’s links, catalog and popup fixes, and clearer borders across all 56 themes. [Read the Build 103 patch notes](release-notes/Biblia-0.9.0-beta-build103-patch-notes.md). The official Build 102 download above remains current until the new Google Play-signed APK is verified.
 
 The current GitHub APK is `Biblia-0.9.0-beta-build102.apk` (42,846,202 bytes), with bundled offline BSB Scripture. Bob Souer’s narration is a separate optional 967 MB download. The published APK was downloaded and its SHA-256 verified.
 
