@@ -4,23 +4,23 @@
 
 Biblia is a free, offline-first Android Bible study app. This public repository contains official downloads and distribution information, not the proprietary app source code.
 
-> **Build 104 hotfix:** Replaces Build 103 and fixes the shared selector-rendering crash. Update in place without uninstalling or clearing storage.
+> **Build 105 audio hotfix:** Narration follows manual chapter navigation and previous/next chapter arrows. Includes the Build 104 shared selector crash fix. Update in place without uninstalling or clearing storage.
 
-## [Download Biblia 0.9.0 Beta · Build 104](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build104)
+## [Download Biblia 0.9.0 Beta · Build 105](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build105)
 
-**[Direct APK download · Biblia-0.9.0-beta-build104.apk (45.2 MB)](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build104/Biblia-0.9.0-beta-build104.apk)** · [SHA-256 checksum](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build104/Biblia-0.9.0-beta-build104.apk.sha256)
+**[Direct APK download · Biblia-0.9.0-beta-build105.apk (45.2 MB)](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build105/Biblia-0.9.0-beta-build105.apk)** · [SHA-256 checksum](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build105/Biblia-0.9.0-beta-build105.apk.sha256)
 
 | Distribution channel | Current status |
 | --- | --- |
-| GitHub direct download | **[0.9.0 Beta · Build 104](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build104)** |
-| Google Play closed test | **Build 104 submitted for review (December 25, 2026).** Build 102 remains live for closed testers pending approval; Build 103 was withdrawn. Not a public Play release. |
+| GitHub direct download | **[0.9.0 Beta · Build 105](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build105)** |
+| Google Play closed test | **Build 105 submitted for review (December 25, 2026).** Build 104 remains live for closed testers pending approval; Build 103 was withdrawn. Not a public Play release. |
 | Open Beta | Planned; not yet open to the public. |
 
-The current GitHub APK is `Biblia-0.9.0-beta-build104.apk` (45,152,250 bytes), with bundled offline BSB Scripture. Bob Souer’s narration is a separate optional 967 MB download. The Google-signed APK was verified against the approved hotfix bundle; its published GitHub SHA-256 matches.
+The current GitHub APK is `Biblia-0.9.0-beta-build105.apk` (45,152,250 bytes), with bundled offline BSB Scripture. Bob Souer’s narration is a separate optional 967 MB download. The Google-signed APK was verified against the approved hotfix bundle; its published GitHub SHA-256 matches.
 
 Use the direct APK link above or the release’s **Assets** section. Update in place without uninstalling or clearing app data. The app identity and signing certificate match earlier builds, but a populated in-place upgrade has not yet been verified on a device. Use Google Play for updates if you installed through Google Play. If Android rejects an update, keep your existing installation.
 
-Build 104’s features are described below. [Build 104 hotfix notes](release-notes/Biblia-0.9.0-beta-build104-patch-notes.md) · [Christmas patch notes](release-notes/Biblia-0.9.0-beta-build103-patch-notes.md). The public Google Play Open Beta remains planned; the current Play release is for enrolled closed testers only.
+Build 105’s features are described below. [Build 105 audio hotfix notes](release-notes/Biblia-0.9.0-beta-build105-patch-notes.md) · [Build 104 selector hotfix notes](release-notes/Biblia-0.9.0-beta-build104-patch-notes.md) · [Christmas patch notes](release-notes/Biblia-0.9.0-beta-build103-patch-notes.md). The public Google Play Open Beta remains planned; the current Play release is for enrolled closed testers only.
 
 ---
 
@@ -45,7 +45,7 @@ Biblia is built around a simple principle: let Scripture interpret Scripture. Ra
 ## Read and listen offline
 
 - Open the Berean Standard Bible offline on first launch. Discover additional editions by language and Scripture coverage, with BSB, WEB and KJV featured. Licensed online-only editions are clearly marked and open in your browser.
-- Download the optional complete BSB narration by Bob Souer. Follow along with verse highlighting, automatic chapter advance, playback-speed control, seeking, and background listening.
+- Download the optional complete BSB narration by Bob Souer. Follow along with verse highlighting, automatic chapter advance, playback-speed control, seeking, manual chapter navigation synchronized with active narration, and background listening.
 - Download supported text and audio independently, with background download progress and completion notifications when enabled.
 
 ## See the biblical world
@@ -68,7 +68,8 @@ Less distraction. More Scripture. Study the Word at your own pace.
 
 ## Release history and licensing
 
-- [Current Build 104 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build104)
+- [Current Build 105 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build105)
+- [Archived Build 104 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build104)
 - [Archived Build 103 release (known issue; superseded)](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build103)
 - [Archived Build 102 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build102)
 - [Archived Build 90 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build59)
