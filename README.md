@@ -4,23 +4,23 @@
 
 Biblia is a free, offline-first Android Bible study app. This public repository contains official downloads and distribution information, not the proprietary app source code.
 
-> **Build 103 advisory:** A shared list-rendering issue can crash theme selection, Study selectors, and prevent Historical Maps from opening. Build 103 has been withdrawn from Google Play review. A hotfix is being verified. New installations should use [Build 102](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build102) in the meantime. If already on Build 103, do not uninstall, clear storage, or downgrade; wait for the in-place Build 104 update.
+> **Build 104 hotfix:** Replaces Build 103 and fixes the shared selector-rendering crash. Update in place without uninstalling or clearing storage.
 
-## [Download Biblia 0.9.0 Beta · Build 103 (known issue)](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build103)
+## [Download Biblia 0.9.0 Beta · Build 104](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build104)
 
-**[Direct APK download · Biblia-0.9.0-beta-build103.apk (45.2 MB)](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build103/Biblia-0.9.0-beta-build103.apk)** · [SHA-256 checksum](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build103/Biblia-0.9.0-beta-build103.apk.sha256)
+**[Direct APK download · Biblia-0.9.0-beta-build104.apk (45.2 MB)](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build104/Biblia-0.9.0-beta-build104.apk)** · [SHA-256 checksum](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build104/Biblia-0.9.0-beta-build104.apk.sha256)
 
 | Distribution channel | Current status |
 | --- | --- |
-| GitHub direct download | **[0.9.0 Beta · Build 103](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build103)** |
-| Google Play closed test | **Build 103 withdrawn from review (December 25, 2026).** Build 102 remains live for closed testers; hotfix pending. Not a public Play release. |
+| GitHub direct download | **[0.9.0 Beta · Build 104](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build104)** |
+| Google Play closed test | **Build 104 submitted for review (December 25, 2026).** Build 102 remains live for closed testers pending approval; Build 103 was withdrawn. Not a public Play release. |
 | Open Beta | Planned; not yet open to the public. |
 
-The current GitHub APK is `Biblia-0.9.0-beta-build103.apk` (45,152,250 bytes), with bundled offline BSB Scripture. Bob Souer’s narration is a separate optional 967 MB download. The published APK was downloaded and its SHA-256 verified.
+The current GitHub APK is `Biblia-0.9.0-beta-build104.apk` (45,152,250 bytes), with bundled offline BSB Scripture. Bob Souer’s narration is a separate optional 967 MB download. The Google-signed APK was verified against the approved hotfix bundle; its published GitHub SHA-256 matches.
 
 Use the direct APK link above or the release’s **Assets** section. Update in place without uninstalling or clearing app data. The app identity and signing certificate match earlier builds, but a populated in-place upgrade has not yet been verified on a device. Use Google Play for updates if you installed through Google Play. If Android rejects an update, keep your existing installation.
 
-Build 103’s features are described below. [Christmas patch notes](release-notes/Biblia-0.9.0-beta-build103-patch-notes.md). The public Google Play Open Beta remains planned; the current Play release is for enrolled closed testers only.
+Build 104’s features are described below. [Build 104 hotfix notes](release-notes/Biblia-0.9.0-beta-build104-patch-notes.md) · [Christmas patch notes](release-notes/Biblia-0.9.0-beta-build103-patch-notes.md). The public Google Play Open Beta remains planned; the current Play release is for enrolled closed testers only.
 
 ---
 
@@ -68,7 +68,8 @@ Less distraction. More Scripture. Study the Word at your own pace.
 
 ## Release history and licensing
 
-- [Current Build 103 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build103)
+- [Current Build 104 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build104)
+- [Archived Build 103 release (known issue; superseded)](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build103)
 - [Archived Build 102 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build102)
 - [Archived Build 90 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build59)
 - [Earlier Build 63 patch notes](release-notes/Biblia-0.9.0-beta-build63-patch-notes.md)
