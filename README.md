@@ -4,14 +4,16 @@
 
 Biblia is a free, offline-first Android Bible study app. This public repository contains official downloads and distribution information, not the proprietary app source code.
 
-## [Download Biblia 0.9.0 Beta · Build 103](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build103)
+> **Build 103 advisory:** A shared list-rendering issue can crash theme selection, Study selectors, and prevent Historical Maps from opening. Build 103 has been withdrawn from Google Play review. A hotfix is being verified. New installations should use [Build 102](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build102) in the meantime. If already on Build 103, do not uninstall, clear storage, or downgrade; wait for the in-place Build 104 update.
+
+## [Download Biblia 0.9.0 Beta · Build 103 (known issue)](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build103)
 
 **[Direct APK download · Biblia-0.9.0-beta-build103.apk (45.2 MB)](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build103/Biblia-0.9.0-beta-build103.apk)** · [SHA-256 checksum](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build103/Biblia-0.9.0-beta-build103.apk.sha256)
 
 | Distribution channel | Current status |
 | --- | --- |
 | GitHub direct download | **[0.9.0 Beta · Build 103](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build103)** |
-| Google Play closed test | **Build 103 submitted for Closed testing - Alpha review (December 25, 2026).** Build 102 remains live until approval. Not a public Play release. |
+| Google Play closed test | **Build 103 withdrawn from review (December 25, 2026).** Build 102 remains live for closed testers; hotfix pending. Not a public Play release. |
 | Open Beta | Planned; not yet open to the public. |
 
 The current GitHub APK is `Biblia-0.9.0-beta-build103.apk` (45,152,250 bytes), with bundled offline BSB Scripture. Bob Souer’s narration is a separate optional 967 MB download. The published APK was downloaded and its SHA-256 verified.
