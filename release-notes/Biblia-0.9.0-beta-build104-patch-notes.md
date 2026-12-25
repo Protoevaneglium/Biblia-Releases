@@ -8,4 +8,8 @@ Build 104 replaces Build 103. A shared list-feedback renderer was using the outl
 - All 56 palette definitions and swatches, earlier Scripture search, catalog, Strong’s, tab-memory, wordmark and map improvements remain intact. All 227 app assets are unchanged from Build 103.
 - Maintains the official app ID and original signing identity with a higher version code. Update in place without uninstalling or clearing app storage. Host regression checks passed; a populated physical-device upgrade has not yet been verified.
 
-Build 103 was withdrawn from Play review. Build 104 is being prepared for official distribution and closed testing.
+Build 103 was withdrawn from Play review. Build 104 was submitted for Closed testing – Alpha review on December 25, 2026, and is available as the [official GitHub beta](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build104). Build 102 remains live on Google Play pending approval.
+
+[Verified APK](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build104/Biblia-0.9.0-beta-build104.apk) · [SHA-256 checksum](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build104/Biblia-0.9.0-beta-build104.apk.sha256)
+
+APK SHA-256: `ba15aac3e978ee9751a792859abb5860772232c04c7646ca09267e5d0a69e690`.
