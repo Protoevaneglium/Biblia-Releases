@@ -1,6 +1,6 @@
 # Biblia 0.9.0 Beta · Build 106
 
-Released December 27, 2026 as the official GitHub beta. Submitted to Google Play closed testing; availability in Play depends on Google's review.
+Released December 27, 2026 as the official GitHub beta. Google Play approved Build 106 for enrolled closed testers on December 27, 2026, at 7:37 PM MST.
 
 ## What's new
 
@@ -18,7 +18,7 @@ The universal APK is signed by Google Play with the existing Biblia application 
 
 SHA-256: `6836e82152257af063f8e7d10f3ce383d4abf66a703a57a048ff99350152def9`.
 
-Install the APK over an existing official Biblia release; do not uninstall or clear storage. If installed through Google Play, update through Play once approved. The separate QA 106 installation is not the official app. The existing app identity and signing certificate are preserved; a populated official-device migration test has not independently been completed.
+Install the APK over an existing official Biblia release; do not uninstall or clear storage. If installed through Google Play, update through Play. The separate QA 106 installation is not the official app. The existing app identity and signing certificate are preserved; a populated official-device migration test has not independently been completed.
 
 ## Verification
 
