@@ -4,23 +4,23 @@
 
 Biblia is a free, offline-first Android Bible study app. This public repository contains official downloads and distribution information, not the proprietary app source code.
 
-> **Build 105 audio hotfix:** Narration follows manual chapter navigation and previous/next chapter arrows. Includes the Build 104 shared selector crash fix. Update in place without uninstalling or clearing storage.
+> **Build 106:** Redesigned How to Study, offline Westminster Confession and Nicene Creed, vivid Christmas themes with clearer touch feedback, biblical-context Google searches, and improved app-resume/audio-control recovery. Includes all Build 105 fixes. Update in place without uninstalling or clearing storage.
 
-## [Download Biblia 0.9.0 Beta · Build 105](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build105)
+## [Download Biblia 0.9.0 Beta · Build 106](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build106)
 
-**[Direct APK download · Biblia-0.9.0-beta-build105.apk (45.2 MB)](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build105/Biblia-0.9.0-beta-build105.apk)** · [SHA-256 checksum](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build105/Biblia-0.9.0-beta-build105.apk.sha256)
+**[Direct APK download · Biblia-0.9.0-beta-build106.apk (45.2 MB)](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build106/Biblia-0.9.0-beta-build106.apk)** · [SHA-256 checksum](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build106/Biblia-0.9.0-beta-build106.apk.sha256)
 
 | Distribution channel | Current status |
 | --- | --- |
-| GitHub direct download | **[0.9.0 Beta · Build 105](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build105)** |
-| Google Play closed test | **Build 105 available to enrolled closed testers (December 25, 2026).** [Update through Google Play](https://play.google.com/store/apps/details?id=org.biblia.study.test) without uninstalling. Not a public Play release. |
+| GitHub direct download | **[0.9.0 Beta · Build 106](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build106)** |
+| Google Play closed test | **Build 106 submitted for review (December 27, 2026).** Build 105 was approved December 25; update to 106 when offered through [Google Play](https://play.google.com/store/apps/details?id=org.biblia.study.test). Not a public Play release. |
 | Open Beta | Planned; not yet open to the public. |
 
-The current GitHub APK is `Biblia-0.9.0-beta-build105.apk` (45,152,250 bytes), with bundled offline BSB Scripture. Bob Souer’s narration is a separate optional 967 MB download. The Google-signed APK was verified against the approved hotfix bundle; its published GitHub SHA-256 matches.
+The current GitHub APK is `Biblia-0.9.0-beta-build106.apk` (45,181,070 bytes), with bundled offline BSB Scripture. Bob Souer’s narration is a separate optional 967 MB download. The Google-signed APK was verified against the approved bundle; its published GitHub SHA-256 matches.
 
-Use the direct APK link above or the release’s **Assets** section. Update in place without uninstalling or clearing app data. The app identity and signing certificate match earlier builds, but a populated in-place upgrade has not yet been verified on a device. Use Google Play for updates if you installed through Google Play. If Android rejects an update, keep your existing installation.
+Use the direct APK link above or the release’s **Assets** section. Update in place without uninstalling or clearing app data. The app identity and signing certificate match earlier builds, but a populated official-device upgrade has not independently been verified. Use Google Play for updates if you installed through Google Play. If Android rejects an update, keep your existing installation.
 
-Build 105’s features are described below. [Build 105 audio hotfix notes](release-notes/Biblia-0.9.0-beta-build105-patch-notes.md) · [Build 104 selector hotfix notes](release-notes/Biblia-0.9.0-beta-build104-patch-notes.md) · [Christmas patch notes](release-notes/Biblia-0.9.0-beta-build103-patch-notes.md). The public Google Play Open Beta remains planned; the current Play release is for enrolled closed testers only.
+[Build 106 patch notes](release-notes/Biblia-0.9.0-beta-build106-patch-notes.md) · [Build 105 audio hotfix notes](release-notes/Biblia-0.9.0-beta-build105-patch-notes.md) · [Build 104 selector hotfix notes](release-notes/Biblia-0.9.0-beta-build104-patch-notes.md) · [Christmas patch notes](release-notes/Biblia-0.9.0-beta-build103-patch-notes.md).
 
 ---
 
@@ -34,13 +34,13 @@ Biblia is built around a simple principle: let Scripture interpret Scripture. Ra
 - Search your downloaded Bible offline using exact phrases, related wording, or curated Scripture connections, and explore genuine results in manageable pages. Switch tabs without losing study progress or search results.
 - Compare two translations in stacked reading panes, with independent passage and translation selection.
 - Hold a verse to copy, highlight, take notes, or explore parallels. Your notes, highlights and reading position remain on your device.
-- Learn the Scripture-interprets-Scripture method with a practical How to Study guide.
+- Learn the Scripture-interprets-Scripture method with the redesigned How to Study guide, and explore the Westminster Confession of Faith and Nicene Creed as separate offline historical resources subordinate to Scripture.
 
 ## Go deeper into the original languages
 
 - Explore the full range of assigned Strong’s Hebrew, Aramaic and Greek dictionary numbers offline, with lemmas, transliteration and detailed STEP word senses.
 - Tap linked words in supported editions, including BSB, KJV and ASV, and follow Scripture occurrences into related passages. The World English Bible (WEB) has expanded screened word links across all 66 books. Unverified words are clearly distinguished; lexical coverage varies by edition.
-- See the difference between Scripture itself and supplementary research. Optional Web Search provides up to 100 relevant results, including Protestant commentaries, GotQuestions articles, and historical background from Wikipedia. Sources are identified with links so you can examine them for yourself.
+- See the difference between Scripture itself and supplementary research. Optional Web Search provides up to 100 relevant results, including Protestant commentaries, GotQuestions articles, and historical background from Wikipedia. Sources are identified with links so you can examine them for yourself. Optional Google searches add biblical context to your terms.
 
 ## Read and listen offline
 
@@ -54,7 +54,7 @@ Explore historical biblical locations through maps, illustrations and modern sat
 
 ## Make Biblia your own
 
-- Choose from 56 visual themes with gradient previews, including seasonal palettes and restful light and dark options. Borders have improved visibility.
+- Choose from 56 visual themes with gradient previews, including seasonal palettes and restful light and dark options. Borders have improved visibility, and the Christmas themes now have vivid reds and greens with clearer touch feedback.
 - Set Scripture text from 100% to 200% in 10% steps for comfortable reading.
 - Choose from 70 interface language options for core menus and controls. Some longer help text may remain in English.
 
@@ -68,7 +68,8 @@ Less distraction. More Scripture. Study the Word at your own pace.
 
 ## Release history and licensing
 
-- [Current Build 105 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build105)
+- [Current Build 106 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build106)
+- [Archived Build 105 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build105)
 - [Archived Build 104 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build104)
 - [Archived Build 103 release (known issue; superseded)](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build103)
 - [Archived Build 102 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build102)
