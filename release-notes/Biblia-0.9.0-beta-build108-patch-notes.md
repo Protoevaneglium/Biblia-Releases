@@ -1,6 +1,6 @@
 # Biblia 0.9.0 Beta · Build 108
 
-December 27, 2026 · Official GitHub beta and submitted Google Play closed-test update
+December 27, 2026 · Official GitHub beta and live Google Play closed-test update
 
 ## Chapter navigation and audio controls
 
@@ -23,7 +23,7 @@ These checks are not physical Android execution or guarantees of compatibility o
 - [SHA-256 checksum](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build108/Biblia-0.9.0-beta-build108.apk.sha256)
 - APK size: 45,181,070 bytes. SHA-256: `5c90e446b5b8e01c1d232139317772ccbf064987e012604d5ecab2be8e8902af`.
 - The official APK is Google Play-signed, with the same app-signing certificate and application ID as Build 106. The APK DEX and all 229 assets match the verified signed app bundle. The GitHub asset digest matches the local verified APK.
-- Build 108 was submitted for Google Play Closed testing – Alpha review. Existing Google Play installations should update through the store when offered. Open testing is not yet public.
+- Build 108 was approved and released to selected Google Play Closed testing – Alpha testers on December 27 at 10:08 PM MST. Existing Google Play installations should update through the store when offered. Open testing is not yet public.
 
 Update without uninstalling or clearing app storage. If Android rejects the update, keep the existing installation and its data. Previous releases remain available as historical records.
 
