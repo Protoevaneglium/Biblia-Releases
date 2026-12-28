@@ -13,7 +13,7 @@ Biblia is a free, offline-first Android Bible study app. This public repository 
 | Distribution channel | Current status |
 | --- | --- |
 | GitHub direct download | **[0.9.0 Beta · Build 106](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build106)** |
-| Google Play closed test | **Build 106 submitted for review (December 27, 2026).** Build 105 was approved December 25; update to 106 when offered through [Google Play](https://play.google.com/store/apps/details?id=org.biblia.study.test). Not a public Play release. |
+| Google Play closed test | **Build 106 available to enrolled closed testers (December 27, 2026, 7:37 PM MST).** [Update through Google Play](https://play.google.com/store/apps/details?id=org.biblia.study.test) without uninstalling. Not a public Play release. |
 | Open Beta | Planned; not yet open to the public. |
 
 The current GitHub APK is `Biblia-0.9.0-beta-build106.apk` (45,181,070 bytes), with bundled offline BSB Scripture. Bob Souer’s narration is a separate optional 967 MB download. The Google-signed APK was verified against the approved bundle; its published GitHub SHA-256 matches.
