@@ -13,7 +13,7 @@ Biblia is a free, offline-first Android Bible study app. This public repository 
 | Distribution channel | Current status |
 | --- | --- |
 | GitHub direct download | **[v1.0.0 Stable · Build 114](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v1.0.0)** |
-| Google Play closed test | **Build 114 submitted for review.** Build 112 remains available to enrolled testers until approved. [Update through Google Play](https://play.google.com/store/apps/details?id=org.biblia.study.test) when offered; do not uninstall. |
+| Google Play closed test | **Build 114 is live for enrolled closed testers** (approved and released December 29, 2026). [Update through Google Play](https://play.google.com/store/apps/details?id=org.biblia.study.test); do not uninstall. |
 | Open Beta / pre-registration | Planned, subject to Google Play eligibility. Not yet active. |
 | Google Play production | Planned; not publicly launched. |
 
