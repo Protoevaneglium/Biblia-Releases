@@ -8,7 +8,7 @@ Biblia is a free, offline-first Android Bible study app. This public repository 
 
 ## [Download Biblia 0.9.0 Beta · Build 112](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build112)
 
-**[Direct APK download · Biblia-0.9.0-beta-build112.apk (45.2 MB)](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build112/Biblia-0.9.0-beta-build112.apk)** · [SHA-256 checksum](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build112/Biblia-0.9.0-beta-build112.apk.sha256)
+**[Direct APK download · Biblia-0.9.0-beta-build112.apk (45.2 MB)](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build112/Biblia-0.9.0-beta-build112.apk?download=1)** · [Alternate APK download](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build112/Biblia-0.9.0-beta-build112.apk) · [SHA-256 checksum](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build112/Biblia-0.9.0-beta-build112.apk.sha256)
 
 | Distribution channel | Current status |
 | --- | --- |
@@ -18,7 +18,7 @@ Biblia is a free, offline-first Android Bible study app. This public repository 
 
 The current GitHub APK is `Biblia-0.9.0-beta-build112.apk` (45,201,550 bytes), with bundled offline BSB Scripture. Bob Souer’s narration is a separate optional 967 MB download. The Google-signed APK was verified against the approved bundle; its published GitHub SHA-256 matches.
 
-Use the direct APK link above or the release’s **Assets** section. Update in place without uninstalling or clearing app data. The app identity and signing certificate match earlier builds, but a populated official-device upgrade has not independently been verified. Use Google Play for updates if you installed through Google Play. If Android rejects an update, keep your existing installation.
+Use either direct APK link above or the release’s [**Assets** section](https://github.com/Protoevaneglium/Biblia-Releases/releases/expanded_assets/v0.9.0-beta-build112). Update in place without uninstalling or clearing app data. The app identity and signing certificate match earlier builds, but a populated official-device upgrade has not independently been verified. Use Google Play for updates if you installed through Google Play. If Android rejects an update, keep your existing installation.
 
 [Build 112 comparison patch notes](release-notes/Biblia-0.9.0-beta-build112-patch-notes.md) · [Build 111 audio hotfix notes](release-notes/Biblia-0.9.0-beta-build111-patch-notes.md) · [Build 110 patch notes](release-notes/Biblia-0.9.0-beta-build110-patch-notes.md) · [Build 108 patch notes](release-notes/Biblia-0.9.0-beta-build108-patch-notes.md) · [Build 106 patch notes](release-notes/Biblia-0.9.0-beta-build106-patch-notes.md) · [Build 105 audio hotfix notes](release-notes/Biblia-0.9.0-beta-build105-patch-notes.md) · [Build 104 selector hotfix notes](release-notes/Biblia-0.9.0-beta-build104-patch-notes.md) · [Christmas patch notes](release-notes/Biblia-0.9.0-beta-build103-patch-notes.md).
 
