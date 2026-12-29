@@ -4,23 +4,24 @@
 
 Biblia is a free, offline-first Android Bible study app. This public repository contains official downloads and distribution information, not the proprietary app source code.
 
-> **Build 112:** Rounded, theme-matched borders now frame the two independent Scripture scrolling windows in Study. The Build 111 notification-audio hotfix and all previous improvements are preserved. Update in place without uninstalling or clearing storage.
+> **v1.0.0 Stable · Build 114:** Owner-approved first stable release, with improved startup responsiveness, audio focus handling, multilingual Bible-version search, smaller-screen catalog scrolling and clearer offline narration status. Update in place without uninstalling or clearing storage.
 
-## [Download Biblia 0.9.0 Beta · Build 112](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build112)
+## [Download Biblia v1.0.0 Stable · Build 114](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v1.0.0)
 
-**[Direct APK download · Biblia-0.9.0-beta-build112.apk (45.2 MB)](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build112/Biblia-0.9.0-beta-build112.apk?download=1)** · [Alternate APK download](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build112/Biblia-0.9.0-beta-build112.apk) · [SHA-256 checksum](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v0.9.0-beta-build112/Biblia-0.9.0-beta-build112.apk.sha256)
+**[Direct APK download · Biblia-0.9.0-beta-build114.apk (45.2 MB)](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v1.0.0/Biblia-0.9.0-beta-build114.apk?download=1)** · [Alternate APK download](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v1.0.0/Biblia-0.9.0-beta-build114.apk) · [SHA-256 checksum](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v1.0.0/Biblia-0.9.0-beta-build114.apk.sha256)
 
 | Distribution channel | Current status |
 | --- | --- |
-| GitHub direct download | **[0.9.0 Beta · Build 112](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build112)** |
-| Google Play closed test | **Build 112 available to enrolled closed testers.** Released December 28, 2026 at 5:38 PM MST. [Update through Google Play](https://play.google.com/store/apps/details?id=org.biblia.study.test) when offered; do not uninstall. Not a public Play release. |
-| Open Beta | Planned; not yet open to the public. |
+| GitHub direct download | **[v1.0.0 Stable · Build 114](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v1.0.0)** |
+| Google Play closed test | **Build 114 submitted for review.** Build 112 remains available to enrolled testers until approved. [Update through Google Play](https://play.google.com/store/apps/details?id=org.biblia.study.test) when offered; do not uninstall. |
+| Open Beta / pre-registration | Planned, subject to Google Play eligibility. Not yet active. |
+| Google Play production | Planned; not publicly launched. |
 
-The current GitHub APK is `Biblia-0.9.0-beta-build112.apk` (45,201,550 bytes), with bundled offline BSB Scripture. Bob Souer’s narration is a separate optional 967 MB download. The Google-signed APK was verified against the approved bundle; its published GitHub SHA-256 matches.
+The current APK is the verified Google Play-signed Build 114 (45,201,550 bytes). The v1.0.0 stable release designation does not alter the embedded Android version name `0.9.0-beta`, version code `114` or original package ID `org.biblia.study.test`. It includes offline BSB Scripture; Bob Souer’s narration is a separate optional 967 MB download.
 
-Use either direct APK link above or the release’s [**Assets** section](https://github.com/Protoevaneglium/Biblia-Releases/releases/expanded_assets/v0.9.0-beta-build112). Update in place without uninstalling or clearing app data. The app identity and signing certificate match earlier builds, but a populated official-device upgrade has not independently been verified. Use Google Play for updates if you installed through Google Play. If Android rejects an update, keep your existing installation.
+Use either direct APK link above or the [**Assets** section](https://github.com/Protoevaneglium/Biblia-Releases/releases/expanded_assets/v1.0.0). Both public downloads were verified byte-for-byte against the Google-signed artifact. Update in place without uninstalling or clearing app data. The original signer and app ID are preserved. Use Google Play for updates if you installed through Google Play. If Android rejects an update, keep your existing installation.
 
-[Build 112 comparison patch notes](release-notes/Biblia-0.9.0-beta-build112-patch-notes.md) · [Build 111 audio hotfix notes](release-notes/Biblia-0.9.0-beta-build111-patch-notes.md) · [Build 110 patch notes](release-notes/Biblia-0.9.0-beta-build110-patch-notes.md) · [Build 108 patch notes](release-notes/Biblia-0.9.0-beta-build108-patch-notes.md) · [Build 106 patch notes](release-notes/Biblia-0.9.0-beta-build106-patch-notes.md) · [Build 105 audio hotfix notes](release-notes/Biblia-0.9.0-beta-build105-patch-notes.md) · [Build 104 selector hotfix notes](release-notes/Biblia-0.9.0-beta-build104-patch-notes.md) · [Christmas patch notes](release-notes/Biblia-0.9.0-beta-build103-patch-notes.md).
+[Build 114 stable release notes](release-notes/Biblia-v1.0.0-build114-patch-notes.md) · [Build 112 comparison patch notes](release-notes/Biblia-0.9.0-beta-build112-patch-notes.md) · [Build 111 audio hotfix notes](release-notes/Biblia-0.9.0-beta-build111-patch-notes.md) · [Build 110 patch notes](release-notes/Biblia-0.9.0-beta-build110-patch-notes.md) · [Build 108 patch notes](release-notes/Biblia-0.9.0-beta-build108-patch-notes.md) · [Build 106 patch notes](release-notes/Biblia-0.9.0-beta-build106-patch-notes.md) · [Build 105 audio hotfix notes](release-notes/Biblia-0.9.0-beta-build105-patch-notes.md) · [Build 104 selector hotfix notes](release-notes/Biblia-0.9.0-beta-build104-patch-notes.md) · [Christmas patch notes](release-notes/Biblia-0.9.0-beta-build103-patch-notes.md).
 
 ---
 
@@ -68,7 +69,8 @@ Less distraction. More Scripture. Study the Word at your own pace.
 
 ## Release history and licensing
 
-- [Current Build 112 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build112)
+- [Current v1.0.0 Stable · Build 114 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v1.0.0)
+- [Archived Build 112 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build112)
 - [Previous Build 111 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build111)
 - [Archived Build 110 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build110)
 - [Archived Build 108 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v0.9.0-beta-build108)
