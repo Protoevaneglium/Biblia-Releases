@@ -4,24 +4,24 @@
 
 Biblia is a free, offline-first Android Bible study app. This public repository contains official downloads and distribution information, not the proprietary app source code.
 
-> **v1.0.9 Stable · Build 125:** Galilee Sunrise restores the original sky-blue-to-warm-gold background. All other themes keep their colors.
+> **v1.0.10 Stable · Build 127:** Compare the BSB with Hebrew, Aramaic, New Testament Greek or the Greek Septuagint offline in Study.
 
-## [Download Biblia v1.0.9 Stable · Build 125](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v1.0.9)
+## [Download Biblia v1.0.10 Stable · Build 127](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v1.0.10)
 
-**[Direct APK download · Biblia-1.0.9-build125.apk (52.0 MB)](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v1.0.9/Biblia-1.0.9-build125.apk?download=1)** · [Alternate APK download](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v1.0.9/Biblia-1.0.9-build125.apk) · [SHA-256 checksum](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v1.0.9/Biblia-1.0.9-build125.apk.sha256)
+**[Direct APK download · Biblia-1.0.10-build127.apk (71.3 MB)](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v1.0.10/Biblia-1.0.10-build127.apk?download=1)** · [Alternate APK download](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v1.0.10/Biblia-1.0.10-build127.apk) · [SHA-256 checksum](https://github.com/Protoevaneglium/Biblia-Releases/releases/download/v1.0.10/Biblia-1.0.10-build127.apk.sha256)
 
 | Distribution channel | Current status |
 | --- | --- |
-| GitHub direct download | **[v1.0.9 Stable · Build 125](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v1.0.9)** |
+| GitHub direct download | **[v1.0.10 Stable · Build 127](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v1.0.10)** |
 | Google Play closed test | Enrolled testers: [update in place through Google Play](https://play.google.com/store/apps/details?id=org.biblia.study.test). The GitHub version may appear before Play finishes review. |
 | Open Beta / pre-registration | Planned, subject to Google Play eligibility. Not yet active. |
 | Google Play production | Planned; not publicly launched. |
 
-The current GitHub APK is the Google Play-signed Build 125 (52,016,781 bytes). Android version `1.0.9`, version code `125`, original package ID `org.biblia.study.test`. It includes offline BSB Scripture; Bob Souer’s narration is a separate optional 967 MB download.
+The current GitHub APK is the Google Play-signed Build 127 (71,282,514 bytes). Android version `1.0.10`, version code `127`, original package ID `org.biblia.study.test`. It includes offline BSB Scripture; Bob Souer’s narration is a separate optional 967 MB download.
 
-Use either direct APK link above or the [**Assets** section](https://github.com/Protoevaneglium/Biblia-Releases/releases/expanded_assets/v1.0.9). Both public downloads were verified byte-for-byte against the Google-signed artifact. Update in place without uninstalling or clearing app data. The original signer and app ID are preserved. Use Google Play for updates if you installed through Google Play. If Android rejects an update, keep your existing installation.
+Use either direct APK link above or the [**Assets** section](https://github.com/Protoevaneglium/Biblia-Releases/releases/expanded_assets/v1.0.10). Both public downloads were verified byte-for-byte against the Google-signed artifact. Update in place without uninstalling or clearing app data. The original signer and app ID are preserved. Use Google Play for updates if you installed through Google Play. If Android rejects an update, keep your existing installation.
 
-[Build 125 release notes](release-notes/Biblia-v1.0.9-build125-patch-notes.md) · [Build 124 release notes](release-notes/Biblia-v1.0.8-build124-patch-notes.md) · [Build 123 release notes](release-notes/Biblia-v1.0.7-build123-patch-notes.md) · [Build 122 release notes](release-notes/Biblia-v1.0.6-build122-patch-notes.md) · [Build 121 release notes](release-notes/Biblia-v1.0.5-build121-patch-notes.md) · [Build 120 release notes](release-notes/Biblia-v1.0.4-build120-patch-notes.md) · [Build 118 release notes](release-notes/Biblia-v1.0.3-build118-patch-notes.md) · [Build 117 release notes](release-notes/Biblia-v1.0.2-build117-patch-notes.md) · [Build 116 release notes](release-notes/Biblia-v1.0.1-build116-patch-notes.md) · [Build 115 release notes](release-notes/Biblia-v1.0.0-build115-patch-notes.md) · [Build 114 release notes](release-notes/Biblia-v1.0.0-build114-patch-notes.md) · [Build 112 comparison patch notes](release-notes/Biblia-0.9.0-beta-build112-patch-notes.md) · [Build 111 audio hotfix notes](release-notes/Biblia-0.9.0-beta-build111-patch-notes.md) · [Build 110 patch notes](release-notes/Biblia-0.9.0-beta-build110-patch-notes.md) · [Build 108 patch notes](release-notes/Biblia-0.9.0-beta-build108-patch-notes.md) · [Build 106 patch notes](release-notes/Biblia-0.9.0-beta-build106-patch-notes.md) · [Build 105 audio hotfix notes](release-notes/Biblia-0.9.0-beta-build105-patch-notes.md) · [Build 104 selector hotfix notes](release-notes/Biblia-0.9.0-beta-build104-patch-notes.md) · [Christmas patch notes](release-notes/Biblia-0.9.0-beta-build103-patch-notes.md).
+[Build 127 release notes](release-notes/Biblia-v1.0.10-build127-patch-notes.md) · [Build 125 release notes](release-notes/Biblia-v1.0.9-build125-patch-notes.md) · [Build 124 release notes](release-notes/Biblia-v1.0.8-build124-patch-notes.md) · [Build 123 release notes](release-notes/Biblia-v1.0.7-build123-patch-notes.md) · [Build 122 release notes](release-notes/Biblia-v1.0.6-build122-patch-notes.md) · [Build 121 release notes](release-notes/Biblia-v1.0.5-build121-patch-notes.md) · [Build 120 release notes](release-notes/Biblia-v1.0.4-build120-patch-notes.md) · [Build 118 release notes](release-notes/Biblia-v1.0.3-build118-patch-notes.md) · [Build 117 release notes](release-notes/Biblia-v1.0.2-build117-patch-notes.md) · [Build 116 release notes](release-notes/Biblia-v1.0.1-build116-patch-notes.md) · [Build 115 release notes](release-notes/Biblia-v1.0.0-build115-patch-notes.md) · [Build 114 release notes](release-notes/Biblia-v1.0.0-build114-patch-notes.md) · [Build 112 comparison patch notes](release-notes/Biblia-0.9.0-beta-build112-patch-notes.md) · [Build 111 audio hotfix notes](release-notes/Biblia-0.9.0-beta-build111-patch-notes.md) · [Build 110 patch notes](release-notes/Biblia-0.9.0-beta-build110-patch-notes.md) · [Build 108 patch notes](release-notes/Biblia-0.9.0-beta-build108-patch-notes.md) · [Build 106 patch notes](release-notes/Biblia-0.9.0-beta-build106-patch-notes.md) · [Build 105 audio hotfix notes](release-notes/Biblia-0.9.0-beta-build105-patch-notes.md) · [Build 104 selector hotfix notes](release-notes/Biblia-0.9.0-beta-build104-patch-notes.md) · [Christmas patch notes](release-notes/Biblia-0.9.0-beta-build103-patch-notes.md).
 
 ---
 
@@ -38,6 +38,8 @@ Biblia is built around a simple principle: let Scripture interpret Scripture. It
 - Learn the Scripture-interprets-Scripture method with the redesigned How to Study guide, and explore the Westminster Confession of Faith and Nicene Creed as separate offline historical resources subordinate to Scripture.
 
 ## Go deeper into the original languages
+
+- In either Study pane, choose **Interlinear** for Hebrew, Aramaic and New Testament Greek, or **Septuagint** for the Greek Old Testament. Tap words for details. Septuagint English glosses are draft study aids, with gaps marked. [Coverage and sources](release-notes/Biblia-v1.0.10-build127-patch-notes.md).
 
 - Explore the full range of assigned Strong’s Hebrew, Aramaic and Greek dictionary numbers offline, with lemmas, transliteration and detailed STEP word senses.
 - Tap linked words in supported editions, including BSB, KJV and ASV, and follow Scripture occurrences into related passages. The World English Bible (WEB) has expanded screened word links across all 66 books. Unverified words are clearly distinguished; lexical coverage varies by edition.
@@ -70,7 +72,8 @@ Less distraction. More Scripture. Study the Word at your own pace.
 
 ## Release history and licensing
 
-- [Current v1.0.9 Stable · Build 125 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v1.0.9)
+- [Current v1.0.10 Stable · Build 127 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v1.0.10)
+- [Previous v1.0.9 Stable · Build 125 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v1.0.9)
 - [Previous v1.0.8 Stable · Build 124 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v1.0.8)
 - [Archived v1.0.7 Stable · Build 123 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v1.0.7)
 - [Archived v1.0.6 Stable · Build 122 release](https://github.com/Protoevaneglium/Biblia-Releases/releases/tag/v1.0.6)
